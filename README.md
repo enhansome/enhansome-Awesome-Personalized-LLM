@@ -62,7 +62,7 @@ We strongly encourage the researchers that want to promote their fantastic work 
 | :------------------------------------------------------------------------------------------------------------------------------------------------------------- | :-----: | :--------: | :--------------------------------------------------------------------------------------------------------------------------------------------------: | :--: |
 | [**Does Role-Playing Chatbots Capture the Character Personalities? Assessing Personality Traits for Role-Playing Chatbots**](https://arxiv.org/abs/2310.17976) | Arxiv23 | 2023-10-27 |            [Chat-Haruhi-Suzumiya](https://github.com/LC1332/Chat-Haruhi-Suzumiya) ⭐ 2,123 \| 🐛 43 \| 🌐 Jupyter Notebook \| 📅 2024-08-13           |   -  |
 | [**Can ChatGPT Assess Human Personalities? A General Evaluation Framework**](https://arxiv.org/pdf/2303.01248.pdf)                                             | EMNLP23 | 2023-10-13 |                         [ChatGPT-MBTI](https://github.com/Kali-Hac/ChatGPT-MBTI) ⭐ 100 \| 🐛 0 \| 🌐 Python \| 📅 2024-01-15                         |   -  |
-| [**Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models**](https://arxiv.org/abs/2307.16180)                    |  Arxiv  | 2023-07-30 | [LLMs-MBTI](https://github.com/HarderThenHarder/transformers_tasks/tree/main/LLM/llms_mbti) ⭐ 2,422 \| 🐛 59 \| 🌐 Jupyter Notebook \| 📅 2023-09-29 |   -  |
+| [**Do LLMs Possess a Personality? Making the MBTI Test an Amazing Evaluation for Large Language Models**](https://arxiv.org/abs/2307.16180)                    |  Arxiv  | 2023-07-30 | [LLMs-MBTI](https://github.com/HarderThenHarder/transformers_tasks/tree/main/LLM/llms_mbti) ⭐ 2,423 \| 🐛 59 \| 🌐 Jupyter Notebook \| 📅 2023-09-29 |   -  |
 
 #### Big Five Factors Evaluation
 
@@ -93,7 +93,7 @@ We strongly encourage the researchers that want to promote their fantastic work 
 
 | Title                                                                                                              |  Venue  |    Date    |                                                         Code                                                         | Demo |
 | :----------------------------------------------------------------------------------------------------------------- | :-----: | :--------: | :------------------------------------------------------------------------------------------------------------------: | :--: |
-| [**The Oscars of AI Theater: A Survey on Role-Playing with Language Models**](https://arxiv.org/pdf/2407.11484)    | Arxiv24 | 2024-09-01 | [Awesome-Role Playing-Papers](https://github.com/nuochenpku/Awesome-Role-Play-Papers) ⭐ 236 \| 🐛 0 \| 📅 2024-11-03 |   -  |
+| [**The Oscars of AI Theater: A Survey on Role-Playing with Language Models**](https://arxiv.org/pdf/2407.11484)    | Arxiv24 | 2024-09-01 | [Awesome-Role Playing-Papers](https://github.com/nuochenpku/Awesome-Role-Play-Papers) ⭐ 237 \| 🐛 0 \| 📅 2024-11-03 |   -  |
 | [**Two Tales of Persona in LLMs: A Survey of Role-Playing and Personalization**](https://arxiv.org/pdf/2406.01171) | Arxiv24 | 2024-06-01 |            [PersonaLLM-Survey](https://github.com/MiuLab/PersonaLLM-Survey) ⭐ 118 \| 🐛 2 \| 📅 2024-10-11           |   -  |
 | [**From Persona to Personalization: A Survey on Role-Playing Language Agents**](https://arxiv.org/pdf/2404.18231)  | Arxiv24 | 2023-04-28 |                                                           -                                                          |   -  |
 
@@ -115,4 +115,4 @@ We strongly encourage the researchers that want to promote their fantastic work 
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-25._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-26._
